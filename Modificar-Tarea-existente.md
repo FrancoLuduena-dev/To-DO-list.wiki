@@ -1,4 +1,3 @@
-# Modificar una tarea existente
 Una vez que una tarea fue creada, para poder modificarla, sea por que tuvo avances o errores, utilizamos la clase ModificarTarea
 
 ``` typescript
