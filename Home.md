@@ -27,5 +27,5 @@ Diagrama de clases de la aplicación
 [Estadisticas informaticas de las tareas](https://github.com/FrancoLuduena-dev/To-DO-list/wiki/Estadisticas-Varias-sobre-las-tareas)
 
 ### Persistencia de las tareas ingresadas
-https://github.com/FrancoLuduena-dev/To-DO-list/wiki/Persistencia-de-los-datos
+[Persistencia de los datos]( https://github.com/FrancoLuduena-dev/To-DO-list/wiki/Persistencia-de-los-datos)
 
