@@ -18,6 +18,8 @@ Diagrama de clases de la aplicación
 ### Busquedas de tareas
 [Buscar una tarea por titulo, etiqueta o fecha de vencimiento](https://github.com/FrancoLuduena-dev/To-DO-list/wiki/Buscar-tareas)
 
+[Diagrama de la secuencia de busqueda por etiqueta](https://github.com/FrancoLuduena-dev/To-DO-list/blob/main/diagramas/diagramaSecuenciaBusqueda.jpg?raw=true)
+
 ### Ordenamiento de las tareas
 [Ordenamiento de listas de tareas](https://github.com/FrancoLuduena-dev/To-DO-list/wiki/Ordenamiento-de-tareas)
 
