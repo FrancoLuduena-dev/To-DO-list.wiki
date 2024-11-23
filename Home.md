@@ -6,6 +6,7 @@ Diagrama de clases de la aplicación
 
 ### Crear una nueva Tarea
 [Creación de Tarea](https://github.com/FrancoLuduena-dev/To-DO-list/wiki/Creacion-de-tareas)
+[Diagrama de esta secuencia](https://github.com/FrancoLuduena-dev/To-DO-list/blob/4bf47ccb3ff42548b984588b95e929ea4e5ecf00/diagramas/Creacion%20de%20Tarea.png)
 
 ### Modificar una tarea ya creada
 [Modificar una Tarea existente](https://github.com/FrancoLuduena-dev/To-DO-list/wiki/Modificar-Tarea-existente)
